@@ -20,6 +20,5 @@
 ### 📊 Statistika
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayka80882-debug&show_icons=true&theme=dark&hide_border=true" height="145" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayka80882-debug&layout=compact&theme=dark&hide_border=true" height="145" alt="Əsas Dillər" />
+  <img src="https://streak-stats.demolab.com?user=ayka80882-debug&theme=dark&hide_border=true" height="145" alt="GitHub Streak" />
 </p>
